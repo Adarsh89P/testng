@@ -222,7 +222,7 @@ SCENES = [
           min_dur=5.6, whoosh=True, clicks=[2.6], sfx=[(2.62, "chime")]),
 ]
 
-VO_CUTS = "auto"
+VO_CUTS = [10.22, 20.55, 28.37, 36.17, 47.92, 57.18, 66.14]
 
 if __name__ == "__main__":
     import daily
