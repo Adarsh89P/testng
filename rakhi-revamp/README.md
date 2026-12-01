@@ -32,7 +32,7 @@ no attribution required):
 3. Commit and push to the branch GitHub Pages publishes from.
 
 All links are relative, so the site also works from any other host or folder.
-Two things assume the current address, `https://rakhidas25.github.io/rakhi-das-portfolio/`:
+Two things assume the current address, `https://rakhidas25.github.io/RakhiDas/`:
 the canonical/social-share URLs in each page's `<head>` plus `robots.txt` and `sitemap.xml`,
 and the two links in `404.html`. Update those if the address changes (for example on Vercel).
 

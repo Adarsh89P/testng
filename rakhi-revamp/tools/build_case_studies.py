@@ -10,7 +10,7 @@ from urllib.parse import quote
 
 SITE = os.path.join(os.path.dirname(__file__), '..', 'site')
 OUT = os.path.join(SITE, 'case-studies')
-BASE = 'https://rakhidas25.github.io/rakhi-das-portfolio/'
+BASE = 'https://rakhidas25.github.io/RakhiDas/'
 LINKEDIN = 'https://www.linkedin.com/in/rakhi-das-183381158/'
 ORDER = ['healthcare', 'yoga', 'malta_taxi', 'banking']
 
