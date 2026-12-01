@@ -64,7 +64,7 @@ def s2(cv, t, d, st):                                     # UPI: type number →
         c.font(SANS, 34, True); c.text(PX - c.text_w("Pay") / 2, Y0 + 777, "Pay", (1, 1, 1))
         if stopped:
             cross(c, PX + 150, Y0 + 765, 1.3)
-            c.pill(PX + 270, Y0 + 400, "Rohan ko bhejna tha!", size=26, fam=SANS, col=DARK, bg=YELLOW, bold=True)
+            c.pill(PX, Y0 + 630, "Rohan ko bhejna tha!", size=26, fam=SANS, col=DARK, bg=YELLOW, bold=True)
         if t > TN + 0.6: c.pill(PX + 270, Y0 + 330, "ruko…", size=26, fam=SANS, col=DARK, bg=(0.95, 0.95, 0.96), bold=True)
     stage.compose(cv, t, d, world, K((0, ANCHOR, 1.0), (0.6, (PX + 40, Y0 + 400), 1.12), (d - 0.4, (PX + 60, Y0 + 460), 1.1)),
                   punch=0.05 * max(0, 1 - abs(t - TS) / 0.12), seed=2)
@@ -86,7 +86,7 @@ def s3(cv, t, d, st):                                     # one name stopped a b
         c.c.move_to(cx, cy - 120); c.c.line_to(cx + 100, cy - 80); c.c.line_to(cx + 90, cy + 40)
         c.c.line_to(cx, cy + 120); c.c.line_to(cx - 90, cy + 40); c.c.line_to(cx - 100, cy - 80); c.c.close_path(); c.c.stroke(); c.c.new_path()
         check(c, cx, cy, 2.4, GREEN, k)
-        c.font(MONO, 32, True); c.text(cx - c.text_w("₹5,000 safe") / 2, cy + 190, "₹5,000 safe", GREEN, k)
+        c.font(SANS, 34, True); c.text(cx - c.text_w("₹5,000 safe") / 2, cy + 190, "₹5,000 safe", GREEN, k)
         for j, (lab, at) in enumerate([("Refund ka jhanjhat", 1.8), ("Bank ke chakkar", 2.8)]):
             if t > at:
                 kk = ease(min(1, (t - at) / 0.4))
