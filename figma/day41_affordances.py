@@ -72,9 +72,9 @@ def s2(cv, t, d, st):                                     # Blinkit: green-borde
         if 1.4 < t < TAP + 0.8:
             press = max(0, 1 - abs(t - TAP) / 0.2)
             finger(c, tx + 30 + 60 * max(0, 1 - (t - 1.4) / 1.6), ty + 20 + 120 * max(0, 1 - (t - 1.4) / 1.6), 1.0, press)
-        if t > 1.6: c.pill(PX + 285, Y0 + 240, "kisi ne bataaya?", size=24, fam=SANS, col=DARK, bg=(0.95, 0.95, 0.96), bold=True)
-        if t > 2.4: c.pill(PX + 285, Y0 + 310, "phir bhi pata hai", size=24, fam=SANS, col=DARK, bg=BY, bold=True)
-        if t > TAP + 0.3: c.pill(PX + 285, Y0 + 380, "ADD  →  - 1 +", size=24, fam=SANS, col=(1, 1, 1), bg=BG, bold=True)
+        if t > 1.6: c.pill(PX + 335, Y0 + 240, "kisi ne bataaya?", size=24, fam=SANS, col=DARK, bg=(0.95, 0.95, 0.96), bold=True)
+        if t > 2.4: c.pill(PX + 335, Y0 + 310, "phir bhi pata hai", size=24, fam=SANS, col=DARK, bg=BY, bold=True)
+        if t > TAP + 0.3: c.pill(PX + 335, Y0 + 380, "ADD  →  - 1 +", size=24, fam=SANS, col=(1, 1, 1), bg=BG, bold=True)
     stage.compose(cv, t, d, world, K((0, ANCHOR, 1.0), (0.6, (PX + 60, Y0 + 400), 1.12), (d - 0.4, (PX + 60, Y0 + 440), 1.1)),
                   punch=0.05 * max(0, 1 - abs(t - TAP) / 0.12), seed=2)
     hud(cv); flash(cv, t, TAP, 0.07)
@@ -133,8 +133,10 @@ def s5(cv, t, d, st):                                     # signifiers: raised b
                 c.font(SANS, 28, True); c.text(cx - 4 - c.text_w("Buy") / 2, cy + 143, "Buy", (1, 1, 1), k)
             elif j == 1:
                 sl = 30 * math.sin(t * 2)
+                c.c.save(); c.rrect_path(cx - 190, cy, 380, 300, 24); c.c.clip()
                 c.fill_rrect(cx - 150 + sl, cy + 50, 220, 170, 16, (0.30, 0.30, 0.34), k)
                 c.fill_rrect(cx + 90 + sl, cy + 50, 220, 170, 16, (0.22, 0.22, 0.25), k)
+                c.c.restore(); c.c.new_path()
             elif j == 2:
                 c.fill_rrect(cx - 140, cy + 136, 280, 8, 4, GREY, k)
                 kx = cx - 140 + 280 * (0.5 + 0.35 * math.sin(t * 1.6))
@@ -193,7 +195,6 @@ def s7(cv, t, d, st):                                     # tip: tappable looks 
             c.font(SANS, 28, True); c.text(W / 2 - 360, 960, "click nahi hota?", DIM, k)
             c.fill_rrect(W / 2 - 360, 1000, 260, 76, 38, (0.30, 0.30, 0.33), k)
             c.font(SANS, 26, True); c.text(W / 2 - 230 - c.text_w("Free delivery") / 2, 1048, "Free delivery", DOT, k)
-            c.fill_rrect(W / 2 - 370, 1035, 280, 5, 2, RED, k)
             c.font(SANS, 26, True); c.text(W / 2 - 60, 1048, "toh button mat sajaao", RED, k)
     stage.compose(cv, t, d, world, K((0, (W / 2, 780), 1.05), (d - 0.4, (W / 2, 900), 1.0)), seed=8)
     hud(cv)
